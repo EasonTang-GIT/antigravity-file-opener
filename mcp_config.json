@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "file_opener": {
+      "command": "python",
+      "args": [
+        "-u",
+        "-X",
+        "utf8",
+        "${PLUGIN_ROOT}/bin/server.py"
+      ]
+    }
+  }
+}

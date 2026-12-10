@@ -1,0 +1,18 @@
+{
+  "name": "file-opener",
+  "displayName": "File Opener",
+  "description": "Render an inline Codex-style Open With card for every generated file: open locally with the default app, VS Code/Cursor/Typora/browser, reveal in Explorer, or copy the file path.",
+  "version": "1.0.0",
+  "author": {
+    "name": "EasonTang-GIT",
+    "url": "https://github.com/EasonTang-GIT"
+  },
+  "homepage": "https://github.com/EasonTang-GIT/antigravity-file-opener",
+  "repository": "https://github.com/EasonTang-GIT/antigravity-file-opener",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show the Open With card for the last file you created",
+    "Generate a sample Markdown note so I can test the inline Open With menu",
+    "Open the generated report with my local editor"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "file-opener-tracker": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|write_to_file|create_file|call_mcp_tool|.*show_file_actions.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -u -X utf8 bin/hook_tracker.py PostToolUse",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python -u -X utf8 bin/hook_tracker.py Stop",
+        "timeout": 10
+      }
+    ]
+  }
+}
